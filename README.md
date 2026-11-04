@@ -1,4 +1,7 @@
 # Spotify Twilio Songs
+
+[![Discord](https://img.shields.io/discord/754001738184392704?logo=discord&label=Discord)](https://discord.skerritt.blog)
+
 This is a hackathon project made by [@BrandonSkerritt51](https://github.com/BrandonSkerritt51/) and [@Natfan](https://github.com/Natfan/) to attempt to combine cell phone texting with Spotify to allow users to create a constant playlist on the fly. Thanks to [Spotify.com](https://spotify.com/) for giving us access to development tools, and [Twilio.com](https://twilio.com/) for giving us access to use free mobile phone numbers.
 
 # Todo:
